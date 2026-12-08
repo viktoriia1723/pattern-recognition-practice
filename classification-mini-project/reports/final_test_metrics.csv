@@ -1,0 +1,2 @@
+Фінальна модель,Test Accuracy,Test Precision,Test Recall,Test F1,Test ROC AUC
+"k-NN (k=11, euclidean)",0.8361,0.8462,0.7857,0.8148,0.915
